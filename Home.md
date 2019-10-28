@@ -13,3 +13,8 @@
 ### Patamon
 
 [![](https://github.com/arnaugalz/Github_ArnauGalceran_2B/blob/master/images/Patamon.jpg)](https://digimon.fandom.com/es/wiki/Patamon)
+
+
+### Patamon
+
+[![](https://github.com/arnaugalz/Github_ArnauGalceran_2B/blob/master/images/Gabumon.jpg)](https://digimon.fandom.com/es/wiki/Gabumon)
