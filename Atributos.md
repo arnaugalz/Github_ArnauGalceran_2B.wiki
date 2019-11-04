@@ -7,18 +7,19 @@ Agumon
 | Infantil      |       Reptil  | Vacuna    |
 
 
-Agumon
+Patamon
 
 | Nivel         | Tipo          | Atributos |
 | ------------- |:-------------:|:---------:|
-| Infantil      |       Reptil  | Vacuna    |
+| Infantil      |   Manfiero    | Vacuna |
 
 
 
-Agumon
+Gabumon
 
-| Nivel         | Tipo          | Atributos |
-| ------------- |:-------------:|:---------:|
-| Infantil      |       Reptil  | Vacuna    |
+| Nivel         | Tipo          | Atributos |Familia |
+| ------------- |:-------------:|:---------:|:---------:|
+| Infantil      | Reptil        |  Vacuna   | Espíritus de la naturaleza   |
+
 
 
